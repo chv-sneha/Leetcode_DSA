@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -17,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2651-calculate-delayed-arrival-time](https://github.com/chv-sneha/Leetcode_DSA/tree/master/2651-calculate-delayed-arrival-time) |
 | [2769-find-the-maximum-achievable-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/chv-sneha/Leetcode_DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
