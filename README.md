@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
+| [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,9 +24,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
+## Sorting
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
