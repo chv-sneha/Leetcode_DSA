@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -143,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
