@@ -77,4 +77,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
