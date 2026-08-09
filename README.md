@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
 ## Hash Table
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
+| [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
