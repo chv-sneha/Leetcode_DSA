@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
+| [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0098-validate-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
@@ -161,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
