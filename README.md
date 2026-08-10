@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
 ## Hash Table
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
 ## Sorting
@@ -168,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
