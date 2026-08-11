@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0098-validate-binary-search-tree) |
 | [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
@@ -147,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0148-sort-list) |
 | [0349-intersection-of-two-arrays](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 ## Merge Sort
 |  |
 | ------- |
