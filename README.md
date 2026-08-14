@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0072-edit-distance](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0072-edit-distance) |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
