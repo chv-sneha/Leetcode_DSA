@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 | [2651-calculate-delayed-arrival-time](https://github.com/chv-sneha/Leetcode_DSA/tree/master/2651-calculate-delayed-arrival-time) |
 | [2769-find-the-maximum-achievable-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/2769-find-the-maximum-achievable-number) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
 ## Prefix Sum
 |  |
