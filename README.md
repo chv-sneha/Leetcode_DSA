@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0724-find-pivot-index](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0746-min-cost-climbing-stairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
 ## Sorting
 |  |
