@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0091-decode-ways) |
 | [0152-maximum-product-subarray](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0213-house-robber-ii) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0091-decode-ways) |
 | [0647-palindromic-substrings](https://github.com/chv-sneha/Leetcode_DSA/tree/master/0647-palindromic-substrings) |
 | [1143-longest-common-subsequence](https://github.com/chv-sneha/Leetcode_DSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
