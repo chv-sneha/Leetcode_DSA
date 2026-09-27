@@ -22,25 +22,52 @@ class Solution(object):
                 false
         return len(stack) == 0
         """
+        # stack = []
+        # for ch in s:
+        #     if ch == '(' or ch == '{' or ch == '[':
+        #         stack.append(ch)
+        #     else:
+        #         if not stack:
+        #             return False
+        #         top = stack.pop()
+
+        #         if ch == ')' and top != '(':
+        #             return False
+        #         if ch == '}' and top != '{':
+        #             return False
+        #         if ch == ']' and top != '[':
+        #             return False
+        
+        # return len(stack) == 0
+
         stack = []
+
+        pairs = {
+            ')': '(',
+            '}': '{',
+            ']': '['
+        }
+
         for ch in s:
-            if ch == '(' or ch == '{' or ch == '[':
+            if ch in '([{':
                 stack.append(ch)
+
             else:
                 if not stack:
                     return False
+
                 top = stack.pop()
 
-            if ch == ')' and top != '(':
-                return False
-            if ch == '}' and top != '{':
-                return False
-            if ch == ']' and top != '[':
-                return False
-        
+                if pairs[ch] != top:
+                    return False
+
         return len(stack) == 0
 
 
     
 
         
+
+
+
+      
